@@ -2,6 +2,16 @@
 
 **[Upgrades & release history — running roadmap](docs/Pick_Up_Upgrades_and_Release_History.md)**
 
+Current saved version: [Rev2.10 — Pick Up App](Pick_Up_Rev2.10_2026-12-04.html)
+
+[Download Rev2.10](https://github.com/bobotoole-coder/days-remaining-app/releases/download/pick-up-rev2.10/Pick_Up_Rev2.10_2026-12-04.html)
+
+Rev2.10 repairs same-ID request-history imports: a newer explicitly timestamped history edit updates the existing attempt rather than keeping a stale outcome or creating a duplicate. Denied accounts without a chosen personal revisit date display “timer not set,” remain nonselectable, and are not automatically due. All selection, evaluation and availability rules stay unchanged. See [release notes](docs/Pick_Up_Rev2.10_Release_Notes.md).
+
+**Upgrade:** preserve a fresh JSON backup; download/open Rev2.10; use **Import CSV/JSON** to import the latest full JSON. If records are already visible through shared storage, the same import applies the scoped updates. Re-import is idempotent. Keep the prior app and backup as fallback. No data is sent automatically to Compass or Supabase.
+
+## Previous release
+
 Current saved version: [Rev2.9 — Pick Up App](Pick_Up_Rev2.9_2026-10-31.html)
 
 [Download Rev2.9](https://github.com/bobotoole-coder/days-remaining-app/releases/download/pick-up-rev2.9/Pick_Up_Rev2.9_2026-10-31.html)
